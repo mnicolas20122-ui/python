@@ -1,0 +1,5 @@
+num1 = input("Introduce una frase: ")
+num2 = input("Introduce una frase: ")
+num3 = input("Introduce una frase: ")
+larga= max(num1,num2,num3, key=len)
+print ("la frase mas larga es: ", larga)
